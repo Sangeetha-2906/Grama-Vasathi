@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355758572953",
+    "project_id": "grama-vasathi-129e3",
+    "storage_bucket": "grama-vasathi-129e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355758572953:android:69c5bec58746775115bf08",
+        "android_client_info": {
+          "package_name": "com.example.grama_vasathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHO77m3Eeho3XUgNGTloR1dCtHfncl92I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
